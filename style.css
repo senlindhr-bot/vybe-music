@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 380px;
+    min-height: 550px;
+    margin: 0;
+    background: #0e1728;
+    color: #ebf3ff;
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 15px 0;
+}
+
+header h1 {
+    color: #087aff;
+    font-size: 42px;
+    letter-spacing: 5px;
+    margin: 0;
+}
+
+header p {
+    color: #8da6c9;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+button,
+.add-button {
+    background: #087aff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+nav button {
+    flex: 1;
+}
+
+button:hover,
+.add-button:hover {
+    background: #005dcc;
+}
+
+h2 {
+    font-size: 19px;
+    color: #087aff;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #263d60;
+    background: #17243a;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.song-row {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.song-button {
+    flex: 1;
+    text-align: left;
+    background: #17243a;
+}
+
+.rename-button {
+    font-size: 10px;
+}
+
+.add-button {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.player {
+    margin-top: 25px;
+    padding: 15px;
+    background: #17243a;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#nowPlaying {
+    color: #087aff;
+    font-weight: bold;
+}
+
+#progressBar {
+    width: 100%;
+    accent-color: #087aff;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+[hidden] {
+    display: none !important;
+}
