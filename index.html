@@ -1,29 +1,87 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
-<HTML>
-<HEAD>
-  <META http-equiv="Content-Type" content="text/html; charset=Windows-1252">
-  <TITLE>Command Line Version User's Guide</TITLE>
-  <LINK href="style.css" rel="stylesheet" type="text/css">
-</HEAD>
+\<!DOCTYPE html>
 
-<BODY>
+\<html lang="en">
 
-<H1>Command Line Version User's Guide</H1>
+\<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
+```
+<title>VYBE</title>
 
-<P>7z.exe is the command line version of 7-Zip. 7z.exe uses 7z.dll
-from the 7-Zip package. 7z.dll is used by the 7-Zip File Manager also.</LI>
+<link rel="stylesheet" href="style.css">
+```
 
-<P>7za.exe (a = alone) is a standalone version of 7-Zip.
-7za.exe supports only 7z, xz, lzma, cab, zip, gzip, bzip2 and tar formats.
-7za.exe doesn't use external modules.</LI>
+\</head>
 
-<UL>
-  <LI><A href = "syntax.htm">Command Line syntax</A></LI>
-  <LI><A href = "exit_codes.htm">Exit Codes</A></LI>
-  <LI><A href = "commands/index.htm">Commands</A></LI>
-  <LI><A href = "switches/index.htm">Switches</A></LI>
-</UL>
+\<body>
 
-</BODY>
-</HTML>
+```
+<div class="app">
+
+    <header>
+        <h1>VYBE</h1>
+        <p>YOUR MUSIC. YOUR VIBE.</p>
+    </header>
+
+    <nav>
+        <button id="homeButton">HOME</button>
+        <button id="libraryButton">LIBRARY</button>
+    </nav>
+
+    <main id="homeScreen">
+        <h2>Discover Music</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search your music..."
+        >
+
+        <div id="songList"></div>
+    </main>
+
+    <main id="libraryScreen" hidden>
+        <h2>Your Library</h2>
+
+        <label class="add-button" for="musicInput">
+            + ADD SONGS
+        </label>
+
+        <input
+            type="file"
+            id="musicInput"
+            accept="audio/*"
+            multiple
+            hidden
+        >
+
+        <div id="libraryList"></div>
+    </main>
+
+    <section class="player">
+
+        <p id="nowPlaying">Welcome to VYBE!</p>
+
+        <audio id="audioPlayer"></audio>
+
+        <input
+            type="range"
+            id="progressBar"
+            min="0"
+            max="100"
+            value="0"
+        >
+
+        <div class="controls">
+            <button id="playButton">▶ PLAY</button>
+            <button id="stopButton">■ STOP</button>
+        </div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+```
+
+\</body>
+\</html>
